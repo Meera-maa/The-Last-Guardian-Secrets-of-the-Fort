@@ -4,23 +4,24 @@
 
 ## About the Game
 
-Explore a historic fort, uncover its hidden secrets, and solve environmental puzzles to progress through the experience. The project aims to combine exploration, problem-solving, and security-inspired challenges in an engaging setting influenced by the UAE's heritage.
+The Last Guardian: Secrets of the Fort is a 3D first-person mystery adventure game set in a fictional Emirati heritage fort. The player takes the role of a night guard who investigates the disappearance of a valuable historical artifact by exploring the fort, collecting clues, and solving puzzles.
 
 ## Game Overview
 
-- **Genre:** 3D Adventure / Puzzle
-- **Engine:** Unity 6
+- **Genre:** AdventureAdventure
 - **Platform:** Planned for PC
 - **Setting:** A compact, fort-inspired environment
+- **Theme:** Emirati Heritage, Mystery, Investigation, Security
+- **Tone:** Mysterious, Atmospheric
 - **Status:** Early Development
 
 ## Planned Features
 
-- Explore interconnected areas of the fort.
-- Discover clues and interact with objects.
-- Solve puzzles to unlock new paths and areas.
-- Experience challenges inspired by observation, access control, and security concepts.
-- Uncover the fort's story and secrets.
+- Explore a 3D Emirati-inspired heritage fort.
+- Examine objects, read notes, and interact with doors and mechanisms.
+- Collect important clues and evidence to understand the mystery.
+- Solve different puzzles using symbols, numbers, and collected information.
+- Unlock new rooms and progress through the fort until reaching the final chamber.
 
 ## Project Goals
 
